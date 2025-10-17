@@ -1,0 +1,3 @@
+[INFO] 11-09-2025 03:49:08 [main] [Tests.TC01_LoginTests.setup(TC01_LoginTests.java:34)] - Chrome browser is opened
+[INFO] 11-09-2025 03:49:09 [main] [Listeners.ITestResultListener.onTestStart(ITestResultListener.java:13)] - Test Case: null Started
+[INFO] 11-09-2025 03:49:10 [main] [Listeners.ITestResultListener.onTestSuccess(ITestResultListener.java:17)] - Test Case: null Passed

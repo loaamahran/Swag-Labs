@@ -1,0 +1,14 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="Checkout suite">
+    <listeners>
+        <listener class-name="Listeners.ITestResultListener"></listener>
+        <listener class-name="Listeners.InvokeMethodListener"></listener>
+    </listeners>
+    <test name="Checkout test">
+        <classes>
+            <class name="Tests.TC04_CheckoutTest">
+
+            </class>
+        </classes>
+    </test>
+</suite>
